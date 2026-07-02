@@ -13,3 +13,4 @@ frontend/dist/
 # ── Environment ───────────────────────────────────────
 .env
 .env.local
+*.pem
