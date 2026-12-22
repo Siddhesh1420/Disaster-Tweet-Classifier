@@ -1,5 +1,7 @@
 # TweetSense - Disaster Tweet Classifier
 
+> **Status:** Live demo currently offline. Model and code are available here.
+
 A full-stack NLP application that classifies tweets as Disaster or Non-Disaster using a fine-tuned DistilBERT model.
 
 ---
